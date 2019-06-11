@@ -1,4 +1,4 @@
-##Gameplay
+## Gameplay
 
 There are a series of diseases that have struck the United States. These disease are currently only present in certain counties, as seen on the map. However, the diseases will soon spread across borders, infecting and eventually turning people into zombies. Your goal is to make sure that this doesn't happen.
 
@@ -7,7 +7,7 @@ The population affected by a disease in a given area is listed on the game page.
 Just like in CFBRisk, you can make one action per day. Your action is not set until 3 PM ET, at which point it locks and becomes final.
 
 Unlike in CFBRisk, you cannot move freely about controlled territories. You begin in a given territory and in order to do an action within that territory, you must move to that territory first as an action.
-##Actions
+## Actions
 
 Here is a list of all of the actions you can take:
 
@@ -30,6 +30,6 @@ There is an addition, not-yet-unlocked action, "Field Research", that allows you
 
 Each time you take an action, you contribute to a "Tech Tree" for your team that allows you to upgrade the efficacy of your action. When enough users from a team choose an action, the next branch of the Tech Tree will unlock, allowing for greater efficacy in taking these actions. 
 
-##Endgame
+## Endgame
 
 The ultimate objective to eradicate the three diseases that are currently in play, as well as any others that may pop up (and further threats to humanity). We need to do this by coordinate within GT and with other teams to eradicate these diseases - curing the already affected citizens and preventing further spread. We need your help - are you in?
