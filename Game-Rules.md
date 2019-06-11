@@ -1,13 +1,30 @@
-## Gameplay
+New to CFBdemic, or a CFBRisk veteran who's feeling confused about how to play? You can find detailed instructions on how to play  [here](https://cfbdemic.redditcfb.com/rules.php) and [here](https://www.reddit.com/r/CFBdemic/comments/bz1p3l/how_to_play_rcfbdemic/) - but here's a reader's digest version on how to play CFBDemic!
 
-There are a series of diseases that have struck the United States. These disease are currently only present in certain counties, as seen on the map. However, the diseases will soon spread across borders, infecting and eventually turning people into zombies. Your goal is to make sure that this doesn't happen.
+##Gameplay
 
-The population affected by a disease in a given area is listed on the game page. Each subsequent day, the disease will attempt to spread, infecting more people and turning them into zombies. As the disease spreads, you can take actions that will prevent the spread of the disease, or work towards curing it. 
+There are a series of diseases that have struck the United States. these diseases are currently only present in certain areas, as seen on the map. However, the diseases will soon spread across borders, infecting and eventually turning people into zombies. Your goal is to make sure that this doesn't happen.
 
-Just like in CFBRisk, you can make one action per day. Your action is not set until 3 PM ET, at which point it locks and becomes final.
+The population affected by a disease in a given area is listed at the bottom of the game page. Each subsequent day, the disease will attempt to spread, infecting more people and turning them into zombies. As the disease spreads, you can take actions that will prevent the spread of the disease, or work towards curing it.
+
+Just like in CFBRisk, you can make one action per day, and that action is restrained to your current location. **Your action is not set until 3 PM ET, at which point it locks and becomes final.**
 
 Unlike in CFBRisk, you cannot move freely about controlled territories. You begin in a given territory and in order to do an action within that territory, you must move to that territory first as an action.
-## Actions
+
+##NPCs
+
+Your goal is to protect the citizens of American from falling victim to these diseases. There are three (currently known) diseases, but each has the following stages:
+
+1. Infected - The NPC has the disease!
+
+2. Contagious - The NPC can spread the disease to the population!
+
+3. Zombified - The NPC has turned into a zombie!
+
+NPCs are healthy until they are infected with a disease, at which they progress through the above stages unless there is an intervention of the player's part.
+
+Note that when we're talking about NPCs, we are talking about a *large number* of NPCs, several million! The game only deals with NPCs on the scale of populations. The changes in NPC populations will be reflected each day as they change as a result of researchers actions.
+
+##Actions
 
 Here is a list of all of the actions you can take:
 
@@ -23,13 +40,14 @@ Here is a list of all of the actions you can take:
 
 6. Cure - This action cures the populace of a region who have been turned into zombies, making it less likely for others to become zombies. If members of the community are already zombies, "Cure" may move some of them back to contagious, where they can then be "Treated" and eventually "Educated".
 
-It is considerably difficult to cure a zombie, but it is less to difficult to treat a contagious person, and further less difficult to educate them.
+It is considerably difficult to cure a zombie, but less difficult t treat a contagious person, and further less difficult to educate them.
 
-There is an addition, not-yet-unlocked action, "Field Research", that allows you to annotate your "field guide" with all information that you have discovered so far.
-## Tech Trees
+Additionally, there is a not-yet-unlocked action, "Field Research", that allows you to annotate your "field guide" with all the information that you have discovered so far.
 
-Each time you take an action, you contribute to a "Tech Tree" for your team that allows you to upgrade the efficacy of your action. When enough users from a team choose an action, the next branch of the Tech Tree will unlock, allowing for greater efficacy in taking these actions. 
+##Tech Trees
 
-## Endgame
+Each time you take an action, you contribute to unlocking a "Tech Tree" for your team that allows you to upgrade the efficacy of your action. When enough users from a team choose an action, the next branch of the Tech Tree will unlock, allowing for greater efficacy in taking these actions.
 
-The ultimate objective to eradicate the three diseases that are currently in play, as well as any others that may pop up (and further threats to humanity).
+##Endgame
+
+The ultimate objective to eradicate the three diseases that are currently in play, as well as any others that may pop up (and further threats to humanity). What are those threats? Only the mods know...
