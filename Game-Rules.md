@@ -12,7 +12,7 @@ Unlike in CFBRisk, you cannot move freely about controlled territories. You begi
 
 ## NPCs
 
-Your goal is to protect the citizens of American from falling victim to these diseases. There are three (currently known) diseases, but each has the following stages:
+Your goal is to protect the citizens of America from falling victim to these diseases. There are three (currently known) diseases, but each has the following stages:
 
 1. Infected - The NPC has the disease!
 
