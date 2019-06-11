@@ -26,10 +26,10 @@ Here is a list of all of the actions you can take:
 It is considerably difficult to cure a zombie, but it is less to difficult to treat a contagious person, and further less difficult to educate them.
 
 There is an addition, not-yet-unlocked action, "Field Research", that allows you to annotate your "field guide" with all information that you have discovered so far.
-##Tech Trees
+## Tech Trees
 
 Each time you take an action, you contribute to a "Tech Tree" for your team that allows you to upgrade the efficacy of your action. When enough users from a team choose an action, the next branch of the Tech Tree will unlock, allowing for greater efficacy in taking these actions. 
 
 ## Endgame
 
-The ultimate objective to eradicate the three diseases that are currently in play, as well as any others that may pop up (and further threats to humanity). We need to do this by coordinate within GT and with other teams to eradicate these diseases - curing the already affected citizens and preventing further spread. We need your help - are you in?
+The ultimate objective to eradicate the three diseases that are currently in play, as well as any others that may pop up (and further threats to humanity).
