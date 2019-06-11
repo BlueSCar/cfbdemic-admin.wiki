@@ -1,6 +1,6 @@
 New to CFBdemic, or a CFBRisk veteran who's feeling confused about how to play? You can find detailed instructions on how to play  [here](https://cfbdemic.redditcfb.com/rules.php) and [here](https://www.reddit.com/r/CFBdemic/comments/bz1p3l/how_to_play_rcfbdemic/) - but here's a reader's digest version on how to play CFBDemic!
 
-##Gameplay
+## Gameplay
 
 There are a series of diseases that have struck the United States. these diseases are currently only present in certain areas, as seen on the map. However, the diseases will soon spread across borders, infecting and eventually turning people into zombies. Your goal is to make sure that this doesn't happen.
 
@@ -10,7 +10,7 @@ Just like in CFBRisk, you can make one action per day, and that action is restra
 
 Unlike in CFBRisk, you cannot move freely about controlled territories. You begin in a given territory and in order to do an action within that territory, you must move to that territory first as an action.
 
-##NPCs
+## NPCs
 
 Your goal is to protect the citizens of American from falling victim to these diseases. There are three (currently known) diseases, but each has the following stages:
 
@@ -24,7 +24,7 @@ NPCs are healthy until they are infected with a disease, at which they progress 
 
 Note that when we're talking about NPCs, we are talking about a *large number* of NPCs, several million! The game only deals with NPCs on the scale of populations. The changes in NPC populations will be reflected each day as they change as a result of researchers actions.
 
-##Actions
+## Actions
 
 Here is a list of all of the actions you can take:
 
@@ -44,10 +44,10 @@ It is considerably difficult to cure a zombie, but less difficult t treat a cont
 
 Additionally, there is a not-yet-unlocked action, "Field Research", that allows you to annotate your "field guide" with all the information that you have discovered so far.
 
-##Tech Trees
+## Tech Trees
 
 Each time you take an action, you contribute to unlocking a "Tech Tree" for your team that allows you to upgrade the efficacy of your action. When enough users from a team choose an action, the next branch of the Tech Tree will unlock, allowing for greater efficacy in taking these actions.
 
-##Endgame
+## Endgame
 
 The ultimate objective to eradicate the three diseases that are currently in play, as well as any others that may pop up (and further threats to humanity). What are those threats? Only the mods know...
